@@ -102,13 +102,13 @@ Il server e il client leggono automaticamente i parametri dai rispettivi file di
 
 Una volta avviato il client, è possibile interagire tramite console utilizzando comandi testuali per registrazione, autenticazione, invio di proposte e consultazione delle statistiche.
 
-- register <username> <password>
-- login <username> <password>
-- logout
-- submitProposal <parola1> <parola2> <parola3> <parola4>
-- requestGameInfo [idPartita]
-- requestGameStats [idPartita
-- requestPlayerStats
-- requestLeaderboard <username|-> <limit|-> (Usa - per omettere un parametro)
-- help (Mostra la lista dei comandi disponibili)
+- *register <username> <password>*
+- *login <username> <password>*
+- *logout*
+- *submitProposal <parola1> <parola2> <parola3> <parola4>*
+- *requestGameInfo [idPartita]*
+- *requestGameStats [idPartita*
+- *requestPlayerStats*
+- *requestLeaderboard <username|-> <limit|->* (Usa - per omettere un parametro)
+- *help* (Mostra la lista dei comandi disponibili)
 
